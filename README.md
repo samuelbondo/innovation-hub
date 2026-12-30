@@ -209,7 +209,7 @@ http://localhost/group1/
 
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | `sam@gmail.com` | `Yayeebondo1996!` |
+| Admin | `sam@gmail.com` | `[removed. Create your own strong admin password during setup and never commit it to Git.]` |
 | Teacher | `alan.mensah@sms.edu` | `password` |
 | Student | `alice@example.com` | `password` |
 

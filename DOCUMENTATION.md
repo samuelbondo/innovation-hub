@@ -17,7 +17,7 @@
 11. [CSV Course Import](#11-csv-course-import)
 12. [PDF Reports](#12-pdf-reports)
 13. [Password Policy](#13-password-policy)
-14. [Default Credentials](#14-default-credentials)
+14. [Account Setup](#14-default-credentials)
 15. [Known Limitations](#15-known-limitations)
 16. [Changelog](#16-changelog)
 
@@ -443,11 +443,11 @@ Admin can reset any user or student password from their respective management pa
 
 ---
 
-## 14. Default Credentials
+## 14. Account Setup
 
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | sam@gmail.com | admin123 |
+| Admin | sam@gmail.com | [removed. Create a strong password during setup.] |
 | Teacher (example) | alan.mensah@sms.edu | password |
 | Student (example) | alice@example.com | password |
 

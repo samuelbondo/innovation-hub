@@ -205,9 +205,9 @@ http://localhost/group1/
 
 ---
 
-## 🔑 Default Login Credentials
+## 🔑 Account Setup
 
-| Role | Email | Password |
+| Role | Email | create your own strong password during setup |
 |------|-------|----------|
 | Admin | `sam@gmail.com` | `[removed. Create your own strong admin password during setup and never commit it to Git.]` |
 | Teacher | `alan.mensah@sms.edu` | `password` |
